@@ -3,6 +3,19 @@
 #     url: /assets/pdf/translations/paper-name-pt.pdf
 # `sort_date` controls the shared Research/Media chronology on the home page.
 
+- title: New nature-economy models are needed to understand the macroeconomic and financial implications of the ecological transition
+  authors: Romain Svartzman, Adam Poupard, Jeffrey Althouse, Morgane Gonon, Katie Kedward, Angela Modica Scala, Bastien Bedossa, and Etienne Espagne
+  year: 2027
+  sort_date: 2027-01-01
+  venue: Journal of Environmental Management
+  reference: "423, 131712"
+  image: /assets/img/publication_preview/process_models.png
+  summary: A question-driven modelling pipeline distinguishing static economic exposure from dynamic vulnerability and adaptation, and linking ecological macroeconomic models with financial amplification in nature-related transitions.
+  official_url: https://doi.org/10.1016/j.jenvman.2026.131712
+  pdfs:
+    - language: English
+      url: /assets/pdf/new-nature-economy-models-jema.pdf
+
 - title: Les systèmes nationaux de protection sociale alimentaire. Comparaison structurale France-Brésil
   authors: Adam Poupard
   year: 2026
@@ -21,6 +34,7 @@
 - title: Who pays for a protected Earth? Unequal economic exposure in the race to GBF Target 3
   authors: Adam Poupard and Gabriel Santos Carneiro
   year: 2026
+  image: /assets/img/publication_preview/exposure_paper.svg
   sort_date: 2026-05-15
   venue: Land Use Policy
   reference: "168, 108096"
